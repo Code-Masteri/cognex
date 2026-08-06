@@ -1,0 +1,25 @@
+---
+description: cognex project context + agent lifecycle rules
+alwaysApply: true
+---
+
+# {{PROJECT_NAME}} — cognex rules
+
+Before any non-trivial task, read `context/project-overview.md` and
+`context/architecture.md`. Do not act on partial context.
+
+Use the lifecycle skills in `agent/skills/`:
+- `architecture/` before complex/multi-file work — write a plan to
+  `context/build-plan.md` and wait for approval before implementing.
+- `review/` right after implementing — verify it actually runs before
+  claiming it's done, then update `context/progress-tracker.md`.
+- `remember/` after solving a tricky bug — log it in `context/library-docs.md`
+  or `context/code-standards.md` so it isn't re-debugged from scratch.
+- `recover/` when something that worked breaks — isolate before fixing,
+  smallest possible fix, no drive-by cleanup.
+- `imprint/` after a major milestone — sync ui-registry.md, architecture.md,
+  and progress-tracker.md so context/ stays true to the real codebase.
+
+Never set `approved: yes` in `context/progress-tracker.md` yourself — that
+is a human-only field. Never check an item `[x]` without `tested: yes`,
+and never set `tested: yes` without having actually run/verified the change.
