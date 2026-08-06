@@ -1,0 +1,58 @@
+{
+  "name": "cognex-cli",
+  "version": "1.0.0",
+  "description": "Scaffold a persistent context + agent lifecycle system into any full-stack project so AI coding agents (Claude, Cursor, Copilot, Codex) stop drifting, hallucinating, and quietly breaking things they already fixed. Includes a verify/commit loop that gates commits on tested-and-approved state.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "cognex": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "templates",
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node ./bin/cli.js --help"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "context",
+    "claude",
+    "claude-code",
+    "cursor",
+    "copilot",
+    "codex",
+    "agents.md",
+    "llm",
+    "scaffold",
+    "cli",
+    "nextjs",
+    "supabase",
+    "project-memory",
+    "hallucination",
+    "developer-tools",
+    "git-hooks",
+    "conventional-commits"
+  ],
+  "author": "Allan Alton Kyahaza (Faza) <buymeacoffee.com/allanito>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/allanito/cognex-cli.git"
+  },
+  "homepage": "https://github.com/allanito/cognex-cli#readme",
+  "bugs": {
+    "url": "https://github.com/allanito/cognex-cli/issues"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "fs-extra": "^11.2.0",
+    "prompts": "^2.4.2"
+  }
+}
